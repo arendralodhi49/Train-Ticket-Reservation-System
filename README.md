@@ -13,4 +13,4 @@ Java Web Application using Servlets, JDBC, and MySQL.
 Java | Servlet | JDBC | MySQL | HTML | CSS
 
 ## Author
-Ayush Lodhi
+Arendra Lodhi
